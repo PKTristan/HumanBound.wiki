@@ -3,3 +3,5 @@
 ## [MVP LIST](https://github.com/PKTristan/HumanBound/wiki/MVP-List)
 
 ## [Database Schema](https://github.com/PKTristan/HumanBound/wiki/Database-Schema)
+
+## [User Stories](https://github.com/PKTristan/HumanBound/wiki/User-Stories)
