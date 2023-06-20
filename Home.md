@@ -1,3 +1,3 @@
 # Welcome to the HumanBound wiki!
 
-## [MVP LIST] 
+## [MVP LIST] (https://github.com/PKTristan/HumanBound/wiki/MVP-List)
