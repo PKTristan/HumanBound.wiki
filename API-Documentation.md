@@ -3,10 +3,9 @@
 * path: /api/login
 * method: POST
 * headers: application/json
-* body: 
-* `
+* body: `
 {
-"credential": username or email,
-"password": password
+     "credential": username or email,
+     "password": password
 }
 `
