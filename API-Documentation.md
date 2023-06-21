@@ -59,4 +59,102 @@
   * headers: n/a
   * body: n/a
 
-## 
+## Circle Endpoints
+
+* `GET /circles` - gets a list of all the circles
+  * headers: n/a
+  * body: n/a
+
+* `GET /circles/mine` - gets a list of all circles user is a part of
+
+* `GET /circles/:circleId` - gets a circle details by id plus all its members, and previous books, and messages
+  * headers: n/a
+  * body: n/a
+
+* `POST /circles` - create a new circle
+  * headers: `application/json`
+  * body: `{ "name": circle name, "currentBook": select }`
+
+* `PUT /circles/:circleId` - update name or current book
+  * headers: `application/json`
+  * body: `{ "name": circle name, "currentBook": select }`
+
+* `DELETE /circles/:circleId` - deletes a circle
+  * headers: n/a
+  * body: n/a
+
+
+## Review Endpoints
+
+* `GET /books/:bookId/reviews` - gets all reviews of a certain book
+  * headers: n/a
+  * body: n/a
+
+* `GET /review/:reviewId` - gets a review and their replies
+  * headers: n/a
+  * body: n/a
+
+* `POST /books/:bookId/reviews` - creates a new review for book
+  * headers: `application/json`
+  * body: `{ "review": 'this is my review' }`
+
+* `PUT /reviews/:reviewId` - edits your review
+  * headers: `application/json`
+  * body: `{ "review": 'this is my review' }`
+
+* `DELETE /reviews/:reviewId` - deletes a review by id
+  * headers: n/a
+  * body: n/a
+
+## Replies Endpoints
+
+* `POST /reviews/:reviewId/replies` - creates a new reply to a review
+  * headers: `application/json`
+  * body: `{ "reply": 'this is my reply' }`
+
+* `PUT /replies/:replyId` - edits a reply to a review
+  * headers: `application/json`
+  * body: `{ "reply": 'this is my reply' }`
+
+* `DELETE /replies/:replyId` - deletes a reply to a review
+  * headers: n/a
+  * body: n/a
+
+## Messages Endpoints 
+
+* `POST /circle/:circleId/messages` - creates a new message in the circle
+  * headers: `application/json`
+  * body: `{ "message": 'this is the message im sending. hi chat.' }`
+
+* `PUT /messages/:messageId` - edits a message you sent
+  * headers: `application/json`
+  * body: `{ "message": 'hi im editing' }`
+
+* `DELETE /messages/:messageId` - deletes a message you sent/ owner can delete messages too
+  * headers: n/a
+  * body: n/a
+
+## Members Endpoints 
+
+* `POST /circles/:circleId/members` - requests membership to a group
+  * headers: `application/json`
+  * body: n/a
+
+* `PUT /members/:memberId` - owner approves request or gives host permissions
+  * headers: `application/json`
+  * body: `{ "status": 'member'/'host' }`
+
+* `DELETE /members/:memberId` - owner denies the request
+  * headers: n/a
+  * body: n/a
+
+
+## PrevBooks Endpoints
+
+* `DELETE /prev/:prevId` - deletes a previously read book from circle
+  * headers: n/a
+  * body: n/a
+
+
+
+
