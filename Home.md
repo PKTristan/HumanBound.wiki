@@ -5,3 +5,5 @@
 ## [Database Schema](https://github.com/PKTristan/HumanBound/wiki/Database-Schema)
 
 ## [User Stories](https://github.com/PKTristan/HumanBound/wiki/User-Stories)
+
+## [API Documentation](https://github.com/PKTristan/HumanBound/wiki/API-Documentation)
