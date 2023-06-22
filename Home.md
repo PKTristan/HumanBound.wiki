@@ -7,3 +7,5 @@
 ## [User Stories](https://github.com/PKTristan/HumanBound/wiki/User-Stories)
 
 ## [API Documentation](https://github.com/PKTristan/HumanBound/wiki/API-Documentation)
+
+## [Wire Frames](https://github.com/PKTristan/HumanBound/wiki/Wireframes)
