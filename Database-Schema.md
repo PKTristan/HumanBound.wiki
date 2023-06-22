@@ -1,1 +1,1 @@
-![HumanBound Database Schema](https://i.ibb.co/tLwwVNZ/humanbound-dbdiagram.png)
+![HumanBound Database Schema](https://i.ibb.co/ctx5pnR/humanbound-dbdiagram.png)
