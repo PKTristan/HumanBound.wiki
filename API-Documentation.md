@@ -29,11 +29,11 @@
 
 * `POST /api/books` - creates a new book
   * headers: `application/json`
-  * body: `{ "title": book title, "subtitle": optional, "authors": 'author one,author two', "pdfLink": optional, "publishYear": 2000, "thumbnail": img.url, "pageCount": 567, "synopsis": 'this book is about the challenges the author had to endure...' }`
+  * body: `{ "title": book title, "subtitle": optional, "authors": ['author one', 'author two'], "pdfLink": optional, "publishYear": 2000, "thumbnail": img.url, "pageCount": 567, "synopsis": 'this book is about the challenges the author had to endure...' }`
 
 * `PUT /api/books/:bookId` - sends a request to update the book by id
   * headers: `application/json`
-  * body: `{ "title": book title, "subtitle": optional, "authors": 'author one,author two', "pdfLink": optional, "publishYear": 2000, "thumbnail": img.url, "pageCount": 567, "synopsis": 'this book is about the challenges the author had to endure...' }`
+  * body: `{ "title": book title, "subtitle": optional, "authors": ['author one', 'author two'], "pdfLink": optional, "publishYear": 2000, "thumbnail": img.url, "pageCount": 567, "synopsis": 'this book is about the challenges the author had to endure...' }`
 
 * `DELETE /api/books/:bookId` - sends request for deletion of book by id
   * headers: n/a
