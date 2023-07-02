@@ -42,7 +42,7 @@
 
 ## Approval Endpoints
 
-* `GET /api/approvals` - produces a list of pending approvals`
+* `GET /api/approvals` - produces a list of approvals`
   * headers: n/a
   * body: n/a
     * `a pending approval with all empty fields means a deletion, reminder that approvals do not have the same constraints as the books table themselves so admin must make sure all fields are okay before approving, although frontend precautions and errors should be present to assist.`
