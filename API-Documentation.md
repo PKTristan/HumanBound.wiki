@@ -47,6 +47,12 @@
   * body: n/a
     * `a pending approval with all empty fields means a deletion, reminder that approvals do not have the same constraints as the books table themselves so admin must make sure all fields are okay before approving, although frontend precautions and errors should be present to assist.`
 
+* `POST /api/approvals` - makes a request to approve the update of book information
+  * headers: n/a
+  * body: n/a
+    * `{ "title": book title, "subtitle": optional, "authors": 'author one, author two', "pdfLink": optional, "publishYear": 2000, "thumbnail": img.url, "pageCount": 567, "synopsis": 'this book is about the challenges the author had to endure...' 
+
+
 * `PUT /api/approvals/:appId/approve` - admin approves the new information for books
   * headers: `application/json`
   * body: `{ "title": book title, "subtitle": optional, "authors": 'author one, author two', "pdfLink": optional, "publishYear": 2000, "thumbnail": img.url, "pageCount": 567, "synopsis": 'this book is about the challenges the author had to endure...' }`
