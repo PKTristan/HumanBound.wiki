@@ -45,7 +45,7 @@
 * `GET /api/approvals` - produces a list of approvals`
   * headers: n/a
   * body: n/a
-    * `a pending approval with an author of DELETE in all caps will be considered a request to delete the book from records`
+    * `a pending approval with a reason of DELETE in all caps will be considered a request to delete the book from records`
 
 * `POST /api/approvals` - makes a request to approve the update of book information
   * headers: n/a
